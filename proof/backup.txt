@@ -1,0 +1,9 @@
+total 12
+drwx------ 2 root root 4096 Jan  1 23:43 .
+drwxr-xr-x 7 root root 4096 Jan  1 21:35 ..
+-rw------- 1 root root  247 Jan  1 23:43 srv_backup_262_20270101_234339.tar.gz
+Latest: /srv/backups/srv_backup_262_20270101_234339.tar.gz
+srv/sales262/
+srv/sales262/q1.txt
+srv/hr262/
+srv/hr262/staff.txt
