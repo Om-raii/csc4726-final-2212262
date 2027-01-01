@@ -1,0 +1,11 @@
+===1. Sales team test ===
+-rw-r--r-- 1 ali262 sales262 11 Jan  1 21:54 /srv/sales262/q1.txt
+sales data
+=== 2. HR team test ===
+-rw-r--r-- 1 omar262 hr262 8 Jan  1 22:05 /srv/hr262/staff.txt
+hr data
+=== 3. Cross-team acess ===
+ls: cannot open directory '/srv/sales262': Permission denied
+ls: cannot open directory '/srv/hr262': Permission denied
+=== 4. Backups access ===
+ls: cannot open directory '/srv/backups': Permission denied
